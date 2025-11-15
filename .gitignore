@@ -1,0 +1,35 @@
+# Ignore pycache directories
+__pycache__/
+
+# Ignore model files
+models/
+
+# Ignore processed data
+processed_train_data.csv
+
+# Ignore generated images and reports
+*.png
+classification_report.txt
+summary_report.md
+
+# Ignore IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Ignore environment files
+.env
+.env.local
+.env.*.local
+
+# Ignore Python virtual environments
+venv/
+env/
+*.pyenv
+
+# Ignore build files
+build/
+dist/
+*.egg-info/
