@@ -1,0 +1,67 @@
+{
+  "Generation_Time": "2025-11-18 16:05:24",
+  "Model_Evaluation_Results": {
+    "LightGBM": {
+      "accuracy": 0.6373,
+      "precision": 0.6365,
+      "recall": 0.652,
+      "f1": 0.6442,
+      "auc": 0.6841
+    },
+    "Logistic Regression": {
+      "accuracy": 0.5942,
+      "precision": 0.5913,
+      "recall": 0.6283,
+      "f1": 0.6092,
+      "auc": 0.592
+    },
+    "DCN V2": {
+      "accuracy": 0.6349,
+      "precision": 0.6364,
+      "recall": 0.6415,
+      "f1": 0.6389,
+      "auc": 0.6845
+    },
+    "DIN": {
+      "accuracy": 0.6393,
+      "precision": 0.6383,
+      "recall": 0.6545,
+      "f1": 0.6463,
+      "auc": 0.6926
+    }
+  },
+  "Performance_Analysis": {
+    "Best_AUC_Model": {
+      "Model_Name": "DIN",
+      "AUC_Score": 0.6926
+    },
+    "Best_Accuracy_Model": {
+      "Model_Name": "DIN",
+      "Accuracy": 0.6393
+    },
+    "Best_F1_Score_Model": {
+      "Model_Name": "DIN",
+      "F1_Score": 0.6463
+    }
+  },
+  "Model_Ranking": {
+    "By_AUC": [
+      "DIN",
+      "DCN V2",
+      "LightGBM",
+      "Logistic Regression"
+    ],
+    "By_Accuracy": [
+      "DIN",
+      "LightGBM",
+      "DCN V2",
+      "Logistic Regression"
+    ],
+    "By_F1_Score": [
+      "DIN",
+      "LightGBM",
+      "DCN V2",
+      "Logistic Regression"
+    ]
+  }
+}

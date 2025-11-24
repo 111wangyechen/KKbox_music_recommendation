@@ -1,0 +1,216 @@
+{
+  "train": {
+    "shape": [
+      7377418,
+      6
+    ],
+    "columns": [
+      "msno",
+      "song_id",
+      "source_system_tab",
+      "source_screen_name",
+      "source_type",
+      "target"
+    ],
+    "dtypes": {
+      "msno": "object",
+      "song_id": "object",
+      "source_system_tab": "object",
+      "source_screen_name": "object",
+      "source_type": "object",
+      "target": "int64"
+    },
+    "memory_usage": 2927.8390340805054,
+    "missing_values": {
+      "msno": 0,
+      "song_id": 0,
+      "source_system_tab": 24849,
+      "source_screen_name": 414804,
+      "source_type": 21539,
+      "target": 0
+    },
+    "missing_percentage": {
+      "msno": 0.0,
+      "song_id": 0.0,
+      "source_system_tab": 0.3368251602389888,
+      "source_screen_name": 5.622617560778039,
+      "source_type": 0.2919585144829804,
+      "target": 0.0
+    }
+  },
+  "test": {
+    "shape": [
+      2556790,
+      6
+    ],
+    "columns": [
+      "id",
+      "msno",
+      "song_id",
+      "source_system_tab",
+      "source_screen_name",
+      "source_type"
+    ],
+    "dtypes": {
+      "id": "int64",
+      "msno": "object",
+      "song_id": "object",
+      "source_system_tab": "object",
+      "source_screen_name": "object",
+      "source_type": "object"
+    },
+    "memory_usage": 1011.2031593322754,
+    "missing_values": {
+      "id": 0,
+      "msno": 0,
+      "song_id": 0,
+      "source_system_tab": 8442,
+      "source_screen_name": 162883,
+      "source_type": 7297
+    },
+    "missing_percentage": {
+      "id": 0.0,
+      "msno": 0.0,
+      "song_id": 0.0,
+      "source_system_tab": 0.3301796393133578,
+      "source_screen_name": 6.370605329338741,
+      "source_type": 0.28539692348608997
+    }
+  },
+  "songs": {
+    "shape": [
+      2296320,
+      7
+    ],
+    "columns": [
+      "song_id",
+      "song_length",
+      "genre_ids",
+      "artist_name",
+      "composer",
+      "lyricist",
+      "language"
+    ],
+    "dtypes": {
+      "song_id": "object",
+      "song_length": "int64",
+      "genre_ids": "object",
+      "artist_name": "object",
+      "composer": "object",
+      "lyricist": "object",
+      "language": "float64"
+    },
+    "memory_usage": 775.7171230316162,
+    "missing_values": {
+      "song_id": 0,
+      "song_length": 0,
+      "genre_ids": 94116,
+      "artist_name": 0,
+      "composer": 1071354,
+      "lyricist": 1945268,
+      "language": 1
+    },
+    "missing_percentage": {
+      "song_id": 0.0,
+      "song_length": 0.0,
+      "genre_ids": 4.0985576923076925,
+      "artist_name": 0.0,
+      "composer": 46.65525710702341,
+      "lyricist": 84.71240942028986,
+      "language": 4.35479375696767e-05
+    }
+  },
+  "members": {
+    "shape": [
+      34403,
+      7
+    ],
+    "columns": [
+      "msno",
+      "city",
+      "bd",
+      "gender",
+      "registered_via",
+      "registration_init_time",
+      "expiration_date"
+    ],
+    "dtypes": {
+      "msno": "object",
+      "city": "int64",
+      "bd": "int64",
+      "gender": "object",
+      "registered_via": "int64",
+      "registration_init_time": "int64",
+      "expiration_date": "int64"
+    },
+    "memory_usage": 6.090705871582031,
+    "missing_values": {
+      "msno": 0,
+      "city": 0,
+      "bd": 0,
+      "gender": 19902,
+      "registered_via": 0,
+      "registration_init_time": 0,
+      "expiration_date": 0
+    },
+    "missing_percentage": {
+      "msno": 0.0,
+      "city": 0.0,
+      "bd": 0.0,
+      "gender": 57.84960613899951,
+      "registered_via": 0.0,
+      "registration_init_time": 0.0,
+      "expiration_date": 0.0
+    }
+  },
+  "song_extra_info": {
+    "shape": [
+      2295971,
+      3
+    ],
+    "columns": [
+      "song_id",
+      "name",
+      "isrc"
+    ],
+    "dtypes": {
+      "song_id": "object",
+      "name": "object",
+      "isrc": "object"
+    },
+    "memory_usage": 545.8884038925171,
+    "missing_values": {
+      "song_id": 0,
+      "name": 2,
+      "isrc": 136548
+    },
+    "missing_percentage": {
+      "song_id": 0.0,
+      "name": 8.710911418306241e-05,
+      "isrc": 5.9472876617344035
+    }
+  },
+  "sample_submission": {
+    "shape": [
+      2556790,
+      2
+    ],
+    "columns": [
+      "id",
+      "target"
+    ],
+    "dtypes": {
+      "id": "int64",
+      "target": "float64"
+    },
+    "memory_usage": 39.013641357421875,
+    "missing_values": {
+      "id": 0,
+      "target": 0
+    },
+    "missing_percentage": {
+      "id": 0.0,
+      "target": 0.0
+    }
+  }
+}

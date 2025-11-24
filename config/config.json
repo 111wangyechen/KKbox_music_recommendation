@@ -1,0 +1,39 @@
+{
+  "data": {
+    "train_path": "datasets/data/raw/train.csv",
+    "test_path": "datasets/data/raw/test.csv",
+    "processed_path": "datasets/processed_train_data.csv",
+    "use_sample_data": true,
+    "sample_size": 50000
+  },
+  "feature_engineering": {
+    "enable_user_profiles": true,
+    "enable_song_profiles": true,
+    "enable_interaction_features": true,
+    "enable_statistical_features": true,
+    "enable_dimensionality_reduction": true,
+    "n_components": 30,
+    "enable_clustering": true,
+    "n_clusters": 5
+  },
+  "models": {
+    "enable_traditional_models": true,
+    "enable_deep_learning": true,
+    "enable_ensemble": true,
+    "deep_learning_models": ["DCNV2", "DIN"],
+    "ensemble_methods": ["weighted", "stacking", "blending", "voting"]
+  },
+  "training": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "cv_folds": 3,
+    "early_stopping": true,
+    "patience": 10
+  },
+  "output": {
+    "save_models": true,
+    "save_predictions": true,
+    "save_reports": true,
+    "output_dir": "../results"
+  }
+}

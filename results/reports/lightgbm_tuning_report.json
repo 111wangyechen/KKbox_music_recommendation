@@ -1,0 +1,117 @@
+{
+  "Model_Type": "lightgbm",
+  "Total_Combinations_Tested": 5,
+  "Best_Parameters": {
+    "n_estimators": 200,
+    "learning_rate": 0.05,
+    "max_depth": 9
+  },
+  "Best_Metrics": {
+    "Accuracy": 0.966,
+    "Precision": 0.9755600814663951,
+    "Recall": 0.9560878243512974,
+    "F1_Score": 0.9657258064516129,
+    "AUC": 0.9934079736318945,
+    "Log_Loss": 0.10620887455611301
+  },
+  "Parameter_Impact_Analysis": {
+    "n_estimators": {
+      "200": 0.9934079736318945,
+      "150": 0.9917519670078679,
+      "50": 0.9884159536638146,
+      "100": 0.9820569282277128
+    },
+    "learning_rate": {
+      "0.05": 0.9925799703198812,
+      "0.1": 0.9907059628238513,
+      "0.01": 0.9711178844715378
+    },
+    "max_depth": {
+      "9": 0.9934079736318945,
+      "7": 0.992373969495878,
+      "5": 0.9797669190676762
+    }
+  },
+  "All_Results": [
+    {
+      "Combination_ID": 1,
+      "Parameters": {
+        "n_estimators": 50,
+        "learning_rate": 0.1,
+        "max_depth": 5
+      },
+      "Metrics": {
+        "accuracy": 0.95,
+        "precision": 0.9574036511156186,
+        "recall": 0.9421157684630739,
+        "f1": 0.9496981891348089,
+        "auc": 0.9884159536638146,
+        "log_loss": 0.1563854345047886
+      }
+    },
+    {
+      "Combination_ID": 2,
+      "Parameters": {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "max_depth": 7
+      },
+      "Metrics": {
+        "accuracy": 0.959,
+        "precision": 0.9713114754098361,
+        "recall": 0.9461077844311377,
+        "f1": 0.9585439838220424,
+        "auc": 0.9929959719838879,
+        "log_loss": 0.10921126433581117
+      }
+    },
+    {
+      "Combination_ID": 3,
+      "Parameters": {
+        "n_estimators": 200,
+        "learning_rate": 0.05,
+        "max_depth": 9
+      },
+      "Metrics": {
+        "accuracy": 0.966,
+        "precision": 0.9755600814663951,
+        "recall": 0.9560878243512974,
+        "f1": 0.9657258064516129,
+        "auc": 0.9934079736318945,
+        "log_loss": 0.10620887455611301
+      }
+    },
+    {
+      "Combination_ID": 4,
+      "Parameters": {
+        "n_estimators": 100,
+        "learning_rate": 0.01,
+        "max_depth": 5
+      },
+      "Metrics": {
+        "accuracy": 0.906,
+        "precision": 0.9078156312625251,
+        "recall": 0.9041916167664671,
+        "f1": 0.906,
+        "auc": 0.9711178844715378,
+        "log_loss": 0.3630875062646145
+      }
+    },
+    {
+      "Combination_ID": 5,
+      "Parameters": {
+        "n_estimators": 150,
+        "learning_rate": 0.05,
+        "max_depth": 7
+      },
+      "Metrics": {
+        "accuracy": 0.959,
+        "precision": 0.967479674796748,
+        "recall": 0.9500998003992016,
+        "f1": 0.9587109768378651,
+        "auc": 0.9917519670078679,
+        "log_loss": 0.1197822312473478
+      }
+    }
+  ]
+}

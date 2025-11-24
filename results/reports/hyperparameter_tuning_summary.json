@@ -1,0 +1,39 @@
+{
+  "Hyperparameter_Tuning_Summary": {
+    "Date": "2025-11-18",
+    "Models_Tested": [
+      "LightGBM",
+      "Logistic Regression"
+    ],
+    "Total_Combinations": 8,
+    "Best_Overall_Model": "LightGBM",
+    "Best_Overall_AUC": 0.9934079736318945,
+    "Model_Performance": {
+      "LightGBM": {
+        "Best_AUC": 0.9934079736318945,
+        "Best_Accuracy": 0.966,
+        "Best_F1": 0.9657258064516129,
+        "Best_Parameters": {
+          "n_estimators": 200,
+          "learning_rate": 0.05,
+          "max_depth": 9
+        }
+      },
+      "Logistic_Regression": {
+        "Best_AUC": 0.9178236712946852,
+        "Best_Accuracy": 0.853,
+        "Best_F1": 0.8537313432835821,
+        "Best_Parameters": {
+          "C": 10.0,
+          "penalty": "l2",
+          "max_iter": 1000
+        }
+      }
+    },
+    "Recommendations": [
+      "LightGBM shows superior performance for this dataset",
+      "Consider using LightGBM for production deployment",
+      "Excellent model performance achieved (AUC > 0.8)"
+    ]
+  }
+}

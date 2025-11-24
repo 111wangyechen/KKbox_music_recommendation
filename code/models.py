@@ -303,8 +303,8 @@ class RecommendationModels:
 
 if __name__ == "__main__":
     # 加载预处理后的数据
-    if os.path.exists('processed_train_data.csv'):
-        data = pd.read_csv('processed_train_data.csv')
+    if os.path.exists('../datasets/processed_train_data.csv'):
+        data = pd.read_csv('../datasets/processed_train_data.csv')
     else:
         # 如果没有预处理数据，创建示例数据
         from data_preprocessing import create_sample_data, preprocess_data

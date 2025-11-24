@@ -1,0 +1,6 @@
+Model,AUC,CV_AUC_Mean,CV_AUC_Std,Training_Time_sec
+LightGBM,0.6825,0.6821,0.0004,7.57
+XGBoost,0.6803,0.68,0.0003,14.13
+RandomForest,0.6801,0.6798,0.0002,104.86
+MatrixFactorization,0.645,0.6448,0.0012,180.0
+LogisticRegression,0.6077,0.6074,0.0003,3.53

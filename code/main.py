@@ -22,9 +22,9 @@ def main():
     from data_preprocessing import load_and_explore_data, preprocess_data
     
     # 检查是否有预处理后的数据
-    if os.path.exists('processed_train_data.csv'):
+    if os.path.exists('../datasets/processed_train_data.csv'):
         print("发现预处理后的数据，直接加载...")
-        processed_data = pd.read_csv('processed_train_data.csv')
+        processed_data = pd.read_csv('../datasets/processed_train_data.csv')
     else:
         # 加载或创建数据
         print("加载或创建示例数据...")
@@ -32,7 +32,7 @@ def main():
         # 预处理数据
         processed_data, label_encoders = preprocess_data(train_data)
         # 保存预处理后的数据
-        processed_data.to_csv('processed_train_data.csv', index=False)
+        processed_data.to_csv('../datasets/processed_train_data.csv', index=False)
         print("预处理后的数据已保存。")
     
     print(f"预处理后的数据形状: {processed_data.shape}\n")

@@ -134,5 +134,5 @@ if __name__ == "__main__":
     processed_data, label_encoders = preprocess_data(train_data)
     
     # 保存预处理后的数据
-    processed_data.to_csv('processed_train_data.csv', index=False)
-    print("\n预处理后的数据已保存为 processed_train_data.csv")
+    processed_data.to_csv('../datasets/processed_train_data.csv', index=False)
+    print("\n预处理后的数据已保存为 ../datasets/processed_train_data.csv")
